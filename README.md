@@ -1,4 +1,4 @@
-<!-- ========================================= -->
+<img width="944" height="518" alt="image" src="https://github.com/user-attachments/assets/09724bae-fb4d-4c5b-ab69-6430071d872f" /><!-- ========================================= -->
 <!--              PART 1 : HEADER              -->
 <!-- ========================================= -->
 
@@ -603,11 +603,10 @@ industry-oriented learning and real-world project exposure.
 
 | Company | Position | Duration | Mode |
 |----------|----------|----------|------|
-| Unified Mentor Pvt. Ltd. | AI & Machine Learning Intern | 2026 | Remote |
 | CodeAlpha | Artificial Intelligence Intern | Jul 2026 – Aug 2026 | Remote |
 | CodeAlpha | Data Science Intern | Jul 2026 – Aug 2026 | Remote |
-| Power BI Internship | Data Analytics Intern | 2026 | Remote |
-| Cyber Security Internship | Cyber Security Intern | 2026 | Remote |
+| Power BI | Data Analytics Intern | 2026 | Remote |
+| Cyber Security | Cyber Security Intern | 2026 | Remote |
 
 ---
 
@@ -820,8 +819,6 @@ Gained practical exposure to cybersecurity fundamentals including network securi
 
 Cyber Security
 
-Networking
-
 Information Security
 
 Risk Assessment
@@ -875,9 +872,8 @@ Problem Solving
 
 - Artificial Intelligence Internship — CodeAlpha
 - Data Science Internship — CodeAlpha
-- AI & Machine Learning Internship — Unified Mentor
-- Power BI Internship
-- Cyber Security Internship
+- Power BI 
+- Cyber Security 
 
 ---
 
@@ -891,15 +887,11 @@ Problem Solving
 
 ✅ Software Development
 
-✅ Full Stack Learning
-
 ✅ Data Analytics
 
 ✅ Cloud Computing
 
 ✅ Git & GitHub
-
-✅ Business Intelligence
 
 ✅ Cyber Security Fundamentals
 
@@ -1030,11 +1022,7 @@ Learning:
   - Deep Learning
   - Computer Vision
   - Generative AI
-  - Large Language Models (LLMs)
-  - AWS Cloud
-  - Docker
-  - System Design
-
+    
 Building:
   - AI Based Applications
   - Machine Learning Projects
@@ -1116,5 +1104,13 @@ If you like my work, consider giving a ⭐ to my repositories and connecting wit
 <!-- ========================================= -->
 <!-- END OF README -->
 <!-- ========================================= -->
+
+## Copyright
+
+© 2026 Anjali Verma. All Rights Reserved.
+
+This repository is shared for portfolio and educational viewing only.
+
+No permission is granted to copy, modify, redistribute, or use this source code without my prior written permission.
 
 
