@@ -1,4 +1,3 @@
-<img width="944" height="518" alt="image" src="https://github.com/user-attachments/assets/09724bae-fb4d-4c5b-ab69-6430071d872f" /><!-- ========================================= -->
 <!--              PART 1 : HEADER              -->
 <!-- ========================================= -->
 
